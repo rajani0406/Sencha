@@ -1,0 +1,241 @@
+#!/usr/bin/expect -f
+
+ 
+
+ 
+
+set installation_path "/root/bin/Sencha/Cmd/7.6.0.87"
+
+ 
+
+spawn sh SenchaCmd-7.6.0.87-linux-amd64.sh
+
+ 
+
+ 
+
+expect "OK \[o, Enter\], Cancel \[c\]"
+
+ 
+
+expect -exact "\r
+Click Next to continue, or Cancel to exit Setup.\r
+Please read the following License Agreement. You must accept the terms of\r
+this agreement before continuing with the installation.\r
+\r
+Sencha Cmd\r
+Copyright (c) 2012-2021 Sencha Inc.\r
+All rights reserved.\r
+licensing@sencha.com\r
+\r
+http://www.sencha.com/legal/sencha-tools-software-license-agreement\r
+\r
+\r
+Commercial License\r
+------------------------------------------------------------------------------------------\r
+Sencha Cmd is licensed commercially for free. See\r
+http://www.sencha.com/legal/sencha-tools-software-license-agreement for\r
+license terms.\r
+\r
+\r
+Third Party Content\r
+------------------------------------------------------------------------------------------\r
+The following third party software is distributed with Sencha Cmd and is\r
+provided under other licenses and/or has source available from other\r
+locations.\r
+\r
+YUI Compressor (BSD licensed)\r
+Site: https://github.com/yui/yuicompressor\r
+\[Enter\]\r
+"
+send -- "\r"
+expect -exact "\r
+License: https://github.com/yui/yuicompressor/blob/master/LICENSE.TXT\r
+\r
+PhantomJS (BSD)\r
+Site: http://www.phantomjs.org\r
+License: https://github.com/ariya/phantomjs/blob/master/LICENSE.BSD\r
+\r
+Google Closure Compiler (Apache)\r
+Site: http://code.google.com/p/closure-compiler/\r
+License: http://www.apache.org/licenses/LICENSE-2.0\r
+\r
+Open-Vcdiff (Apache)\r
+Site: http://code.google.com/p/open-vcdiff/\r
+License: http://www.apache.org/licenses/LICENSE-2.0\r
+\r
+Mozilla Rhino (MPL)\r
+Site: https://developer.mozilla.org/en-US/docs/Rhino\r
+License: http://www.mozilla.org/MPL/2.0/\r
+\r
+GSON (Apache)\r
+Site: http://code.google.com/p/google-gson/\r
+License: http://www.apache.org/licenses/LICENSE-2.0\r
+\r
+JANSI (Apache)\r
+\[Enter\]\r
+"
+send -- "\r"
+expect -exact "\r
+Site: https://github.com/fusesource/jansi\r
+License: http://www.apache.org/licenses/LICENSE-2.0\r
+\r
+Ant-contrib (Apache)\r
+Site: http://ant-contrib.sourceforge.net/\r
+License: http://www.apache.org/licenses/LICENSE-2.0\r
+\r
+Ant (Apache)\r
+Site: http://ant.apache.org/\r
+License: http://www.apache.org/licenses/LICENSE-2.0\
+\r
+Apache Velocity (Apache)\r
+Site: http://velocity.apache.org/\r
+License: http://www.apache.org/licenses/LICENSE-2.0\r
+\r
+Commons-io (Apache)\r
+Site: http://commons.apache.org/io/\r
+License: http://www.apache.org/licenses/LICENSE-2.0\r
+\r
+slf4j (MIT)\r
+Site: http://www.slf4j.org/\r
+\r
+slf4j (MIT)\r
+Site: http://www.slf4j.org/\r
+License: http://www.slf4j.org/license.html\r
+\r
+\[Enter\]\r
+"
+send -- "\r"
+expect -exact "\r
+Compass (MIT)\r
+Site: http://github.com/chriseppstein/compass\r
+License:\r
+http://github.com/chriseppstein/compass/blob/stable/LICENSE.markdown\r
+\r
+Sass (MIT)\r
+Site: http://rubygems.org/gems/sass\r
+License: http://sass-lang.com/documentation/file.MIT-LICENSE.html\r
+\r
+FSSM (MIT)\r
+Site:http://github.com/ttilley/fssm/blob/master/LICENSE\r
+License: https://github.com/ttilley/fssm/blob/master/LICENSE\r
+\r
+ChunkyPNG (MIT)\r
+Site: http://github.com/wvanbergen/chunky_png/wiki\r
+License: https://github.com/wvanbergen/chunky_png/blob/master/LICENSE\r
+\r
+BSJSONAdditions (MIT)\r
+Site: http://github.com/blakeseely/bsjsonadditions\r
+License: http://sheepsystems.com/bookmacster/HelpBook/LicenseBlakeSeely.html\r
+\r
+Reachability (MIT)\r
+Site: http://developer.apple.com/library/ios/#samplecode/Reachability\r
+\[Enter\]\r
+"
+send -- "\r"
+expect -exact "\r
+License:\r
+https://developer.apple.com/library/content/samplecode/Reachability/Listings/LICENSE_txt.html#//apple_ref/doc/uid/DTS40007324-LICENSE_txt-DontLinkElementID_3\r
+\r
+Apache Ant for Windows (Apache)\r
+Site: http://ant.apache.org/bindownload.cgi\r
+License: http://ant.apache.org/license.html\r
+\r
+phloc-css (Apache)\r
+Site: https://code.google.com/p/phloc-css/\r
+License: http://www.apache.org/licenses/LICENSE-2.0\r
+\r
+xfiledialog (Apache)\r
+Site: https://code.google.com/p/xfiledialog/\r
+License: http://www.apache.org/licenses/LICENSE-2.0\r
+\r
+7-Zip (LGPL)\r
+Site: http://www.7-zip.org/sdk.html\r
+License: http://www.7-zip.org/license.txt\r
+\r
+ES6 Module Loader (MIT)\r
+Site: https://github.com/ModuleLoader/es6-module-loader\r
+License:\r
+https://github.com/ModuleLoader/es6-module-loader/blob/master/LICENSE-MIT\r
+\[Enter\]\r
+"
+send -- "\r"
+
+ 
+
+send "\r"
+
+ 
+
+expect "https://github.com/ModuleLoader/es6-module-loader/blob/master/LICENSE-MIT"
+
+ 
+
+ 
+
+send "\r"
+
+ 
+
+ 
+
+send "THIS SOFTWARE IS DISTRIBUTED \"AS-IS\" WITHOUT ANY WARRANTIES, CONDITIONS AND REPRESENTATIONS WHETHER EXPRESS OR IMPLIED, INCLUDING WITHOUT LIMITATION THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, MERCHANTABLE QUALITY, FITNESS FOR A PARTICULAR PURPOSE, DURABILITY, NON-INFRINGEMENT, PERFORMANCE\r"
+
+ 
+
+ 
+
+ 
+
+expect "Yes \[1\], No \[2\]\r"
+
+ 
+
+#sleep 5
+
+ 
+
+send "1\r"
+expect "PRESS ENTER TO CONTINUE"
+
+ 
+
+ 
+
+send "\r"
+
+ 
+
+set timeout 20
+exp_internal 1     # this is debug mode
+#expect "Select the folder where you would like Sencha Cmd to be installed, then\r\nclick Next."
+#send "\r"
+
+ 
+
+expect "Where should Sencha Cmd be installed?"
+send "\r"
+
+ 
+
+ 
+
+expect "Which components should be installed?"
+send "\r"
+
+ 
+
+ 
+
+ 
+
+ 
+
+expect "Do you want to add sencha and sencha-7.6.0.87 to your PATH?"
+send "1\r"
+
+ 
+
+expect eof
+
+
